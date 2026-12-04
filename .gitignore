@@ -1,0 +1,89 @@
+# Dependencies
+node_modules
+bun.lock
+.venv/
+venv/
+.env
+.venv/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Compiled documents
+*.pdf
+*.aux
+*.log
+*.out
+*.synctex.gz
+*.fls
+*.fdb_latexmk
+build/
+
+# Personal data (never commit these — these rules protect future users)
+salary_data.json
+**/job_scraper/seen_jobs.json
+**/job_scraper/seen_jobs.json.bak-*
+**/job_scraper/notion_sync.json
+**/job_scraper/*.md
+*_BehavioralReport.pdf
+linkedin_Profile.pdf
+.env
+.env.*
+*.jpg
+*.jpeg
+*.png
+!cover_letters/OpenFonts/fonts/**
+
+# Personal application output files
+cv/main_*.*
+!cv/main_example.tex
+cv/*.txt
+cover_letters/cover_*.*
+cover_letters/Cover_*.*
+!cover_letters/cover_example.tex
+
+# documents/ subfolder contents are personal — only README and folder structure tracked
+documents/cv/**
+documents/linkedin/**
+documents/diplomas/**
+documents/references/**
+documents/projects/**
+documents/applications/**
+documents/postings/**
+documents/interview/**
+!documents/**/.gitkeep
+
+# Personal job search tracking
+job_search_tracker.csv
+
+# Gmail sync state
+gmail_sync/
+
+# Generated reports
+reports/
+upskill/*.md
+**/upskill/report-*.md
+
+# Company research cache
+company_research/*.json
+
+# Machine-local configuration
+.claude/settings.local.json
+.claude/projects/
+
+# Skills lock
+skills-lock.json
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+.superpowers/
+
+# Agent skills — track source, ignore deps and logs only
+.agents/**/node_modules
+.agents/**/*.log
+.agents/usage/

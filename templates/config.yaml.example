@@ -1,0 +1,46 @@
+# Generic Configuration Template for multi-agent-job-search
+
+# Copy this file to ~/.hermes/config.yaml.local or your agent's config location.
+# Fill in your own values. Do not commit this file with personal data.
+
+# ============================================================================
+# Agent Platform Configuration
+# ============================================================================
+
+# Default LLM provider and model
+# Examples: nvidia/nemotron-3.5-super-vl-120b-a12b, gpt-4o, claude-3-5-sonnet
+model:
+  default: "<YOUR_MODEL>"
+  provider: "<YOUR_PROVIDER>"  # e.g., nvidia, openai, anthropic
+
+# ============================================================================
+# Skill Configuration
+# ============================================================================
+
+skills:
+  # Project-local skill directories (add your workspace path here to enable
+  # project-local skill auto-loading). Only add directories you trust.
+  trusted_project_dirs:
+    # - "/path/to/your/multi-agent-job-search-workspace"
+
+  # External skill directories (read-only)
+  # external_dirs:
+  #   - ~/.agents/skills
+
+# ============================================================================
+# Workspace Configuration
+# ============================================================================
+
+# Path to your job search workspace (personal data lives here, never in repo)
+workspace: "<PATH_TO_YOUR_WORKSPACE>"
+
+# ============================================================================
+# Optional Integrations
+# ============================================================================
+
+# Upwork MCP server (if configured)
+# upwork:
+#   mcp_url: "https://mcp.upwork.com/mcp"
+
+# Gmail and Notion integrations are NOT included in this framework.
+# They are optional future capabilities.

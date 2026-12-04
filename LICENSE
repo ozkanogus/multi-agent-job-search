@@ -1,0 +1,42 @@
+MIT License
+
+Copyright (c) 2026 Mads Lorentzen
+Copyright (c) 2026 ozkanogus (adaptations for multi-agent, agent-agnostic use)
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+## Attribution
+
+This project is adapted from [ai-job-search-dev/ai-job-search](https://github.com/ai-job-search-dev/ai-job-search),
+an AI-powered job application framework originally built on Claude Code by Mads Lorentzen.
+The original project is licensed under the MIT License. This repository preserves
+the original MIT license and copyright notices, and clearly documents all
+modifications and adaptations made for multi-agent, agent-agnostic use.
+
+## Third-Party Components
+
+The following third-party components are used or referenced by this project:
+
+- **ai-job-search-dev/ai-job-search** (MIT) — Original job application framework
+- **ai-job-search-dev/community-portals** (MIT) — Community job portal search skills
+- **Hermes Agent** (Nous Research) — Agent framework (initial target integration)
+- **OpenAI Codex** (OpenAI) — Agent framework (initial target integration)
+
+Each component retains its own license. This project does not bundle third-party
+code; it references external repositories and provides integration instructions.
